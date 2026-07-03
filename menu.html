@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Menu · THRAYAM</title>
+<meta name="description" content="The full Thrayam menu: 230 dishes across South Indian, Tandoor, North Indian, Chinese and Continental kitchens, with live dine-in prices."/>
+<link rel="icon" type="image/png" href="img/logo-color.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/style.css"/>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><img src="img/logo-gold.png" alt="Thrayam blackbuck emblem"/>THRAYAM</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="story.html">Our Story</a>
+      <a href="index.html#specials">Specials</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="visit.html">Visit Us</a>
+    </div>
+    <a class="btn btn-gold nav-cta" href="visit.html">Reserve a Table</a>
+    <button type="button" class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="m-menu" id="mmenu">
+  <a href="index.html">Home</a><a href="story.html">Our Story</a><a href="index.html#specials">Specials</a>
+  <a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit Us</a>
+  <a class="btn btn-gold" href="visit.html">Reserve a Table</a>
+</div>
+
+<header class="page-head" data-glyph="మ">
+  <div class="wrap">
+    <h1>The menu.</h1>
+    <p>Two hundred and thirty dishes across five kitchens, synced from the same menu you scan at the table.</p>
+  </div>
+</header>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-tools">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ece3d1" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="mSearch" type="text" placeholder="Search a dish, e.g. gongura" autocomplete="off"/>
+      </label>
+      <label class="veg-toggle"><input type="checkbox" id="mVeg"/><span class="tr"></span>Veg only</label>
+    </div>
+    <div class="tabs" id="mTabs"></div>
+    <div id="mBody"></div>
+    <p class="menu-note">Dine-in prices. The live table menu is always current: <a href="https://dinein.petpooja.com/qr/h5irybqxau/21" target="_blank" rel="noopener">scan-to-order menu</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f-in">
+    <div class="f-chip"><img src="img/logo-color.png" alt="Thrayam logo"/></div>
+    <div class="f-brand">THRAYAM<small>Fine Andhra dining</small></div>
+    <div class="f-links">
+      <a href="story.html">Our Story</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="visit.html">Visit Us</a>
+    </div>
+    <div class="f-right">© 2026 Thrayam. All rights reserved.<br/>Demo website crafted by <a href="#">AVK Marketing</a>.</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/motion.js"></script>
+<script>
+const MENU = [{"n":"Veg Manchow Soup","p":179,"v":1,"c":"Chinese","s":"Soups","d":""},{"n":"Chicken Manchow Soup","p":199,"v":0,"c":"Chinese","s":"Soups","d":""},{"n":"Sweet Corn Soup Veg","p":179,"v":1,"c":"Chinese","s":"Soups","d":""},{"n":"Chicken Sweet Corn Soup","p":199,"v":0,"c":"Chinese","s":"Soups","d":""},{"n":"Veg Hot & Sour Soup","p":179,"v":1,"c":"Chinese","s":"Soups","d":""},{"n":"Chicken Hot & Sour Soup","p":199,"v":0,"c":"Chinese","s":"Soups","d":""},{"n":"Tandoori Roti","p":79,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Butter Roti","p":89,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Naan","p":99,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Butter Naan","p":99,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Garlic Naan","p":99,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Paneer Naan","p":129,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Royal Naan","p":139,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Lacha Paratha","p":99,"v":1,"c":"Tandoor","s":"Breads","d":""},{"n":"Karivepaku Paneer","p":429,"v":1,"c":"South Indian","s":"Veg Starters","d":""},{"n":"Pachimirchi Mushroom","p":429,"v":1,"c":"South Indian","s":"Veg Starters","d":""},{"n":"Kodi Vepudu","p":499,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Palleturi Royyalu","p":579,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Jeedipappu Kodi Pakodi","p":499,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Ulavacharu Chicken Wings","p":499,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Miriyala Mutton","p":589,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Devil Wings","p":499,"v":0,"c":"South Indian","s":"Non-veg Starters","d":"Too Spicy"},{"n":"Egg Ghee Roast","p":389,"v":1,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Mamsam Vepudu","p":589,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Natu Kodi Vepudu","p":499,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Miriyala Kodi Vepudu","p":479,"v":0,"c":"South Indian","s":"Non-veg Starters","d":""},{"n":"Gongura Chicken Salad","p":299,"v":0,"c":"Continental","s":"Salads","d":""},{"n":"Andhra Spiced Veg Salad","p":279,"v":1,"c":"Continental","s":"Salads","d":""},{"n":"Asian Sesame Chicken Salad","p":299,"v":0,"c":"Continental","s":"Salads","d":""},{"n":"Cut Fruit Salad","p":319,"v":1,"c":"Continental","s":"Salads","d":""},{"n":"Smoke Pineapple Chicken Salad","p":279,"v":0,"c":"Continental","s":"Salads","d":""},{"n":"Keto Broccoli Salad","p":239,"v":1,"c":"Continental","s":"Salads","d":""},{"n":"Apple & Celery Fat Burn Salad","p":299,"v":1,"c":"Continental","s":"Salads","d":"Crisp green apple and celery tossed in lemon-olive oil dressing"},{"n":"Detox Fruit Medley","p":399,"v":1,"c":"Continental","s":"Salads","d":"Light -hydrating fruits curated for aclean and detox - freindly bite"},{"n":"Mango Feta Salad Veg","p":319,"v":1,"c":"Continental","s":"Salads","d":""},{"n":"Thai Crunchy Mango Salad","p":319,"v":1,"c":"Continental","s":"Salads","d":""},{"n":"Avakaya Muddapappu Annam","p":349,"v":1,"c":"South Indian","s":"Killer Combos","d":""},{"n":"Butter Chicken Fried Rice","p":499,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Noodle Doodle Veg","p":459,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Noodle Doodle Chicken","p":499,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Noodle Doodle Prawn","p":519,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Veg Hakka Noodles","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Chicken Hakka Noodles","p":429,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Prawn Hakka Noodles","p":479,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Egg Hakka Noodles","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Veg Soft Noodles","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Egg Soft Noodles","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Chicken Soft Noodles","p":429,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Prawns Soft Noodles","p":479,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Fried Rice Veg","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Fried Rice Chicken","p":419,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Fried Rice Prawn","p":459,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Fried Rice Egg","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Veg Hakka Fried Rice","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Chicken Hakka Fried Rice","p":429,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Prawn Hakka Fried Rice","p":459,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Noodles Veg","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Noodles Prawn","p":459,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Noodles Egg","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Egg Hakka Fried Rice","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Schezwan Noodles Chicken","p":419,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Chicken Fried Rice","p":429,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Prawns Fried Rice","p":479,"v":0,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Veg Fried Rice","p":379,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Egg Fried Rice","p":399,"v":1,"c":"Chinese","s":"Rice & Noodles","d":""},{"n":"Gutti Vankaya Kura","p":289,"v":1,"c":"South Indian","s":"Veg Curries","d":""},{"n":"Mamidikai Pappu","p":279,"v":1,"c":"South Indian","s":"Veg Curries","d":""},{"n":"Kodi Kura","p":459,"v":0,"c":"South Indian","s":"Non-veg Curries","d":""},{"n":"Naatu Kodi Pulusu","p":499,"v":0,"c":"South Indian","s":"Non-veg Curries","d":""},{"n":"Andhra Mutton Curry","p":629,"v":0,"c":"South Indian","s":"Non-veg Curries","d":""},{"n":"Cheese Cake (seasonal)","p":299,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Gulab Jamun Tiramisu","p":299,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Capybara Panna Cotta","p":459,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Carrot Halwa Brownie","p":249,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Elaneer Payasam","p":259,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Fudge Cake","p":299,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Tres Leches","p":279,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Mango Malai Coconut","p":399,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Mango Tres Leches","p":399,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Mango Sticky Rice","p":399,"v":1,"c":"Desserts","s":"Desserts","d":""},{"n":"Packaged Drinking Water","p":38,"v":1,"c":"Drinks","s":"Beverages","d":""},{"n":"Fresh Lime Soda","p":119,"v":1,"c":"Drinks","s":"Beverages","d":""},{"n":"Aerated Drinks","p":79,"v":1,"c":"Drinks","s":"Beverages","d":""},{"n":"Redbull","p":199,"v":1,"c":"Drinks","s":"Beverages","d":""},{"n":"Newton Gravity","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":"Red apple, cranberry, vegan foam"},{"n":"Thrayam Shikanji","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":"spicy drink with a tamarind twist, hjmola lovers dream"},{"n":"Dreamy Orange","p":279,"v":1,"c":"Drinks","s":"Mocktails","d":"Real Imported Orange juice, Vanilla ice cream, grenadine syrup and milk"},{"n":"Sky High","p":229,"v":1,"c":"Drinks","s":"Mocktails","d":"blue curacao, lemon, mint, soda, sprite."},{"n":"Fresh Fruit Mojito","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":"real fruits, Pom, orange,peach, cranberry juice lime and mint"},{"n":"Coco On The Beach","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":"Tropical summer vibe, pineapple, coconut and ice cream blended with a hint of passion fruit. Tiki style"},{"n":"Apple Moon Drop","p":279,"v":1,"c":"Drinks","s":"Mocktails","d":"cold pressed seedless green grape, cold pressed italian alps green apple, lime juice, ginger ale"},{"n":"Black Velvet","p":279,"v":1,"c":"Drinks","s":"Mocktails","d":"Black Grape fermented 24-48 hours with all spices and our Secret ingredients G&G to give a pickled juice, topped with Aromatic Bubble, to be sipped with peri peri on the rim"},{"n":"Evil Eye","p":279,"v":1,"c":"Drinks","s":"Mocktails","d":"Cold pressed pine apple juice, Blue curaco and fresh cream, topped with specially crafted rice paper to thwart away negative energy"},{"n":"Dragon Blaze","p":299,"v":1,"c":"Drinks","s":"Mocktails","d":""},{"n":"Sunrise-in","p":229,"v":1,"c":"Drinks","s":"Mocktails","d":""},{"n":"Banana Blast","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":""},{"n":"B-2 Biscoff Bomber","p":349,"v":1,"c":"Drinks","s":"Mocktails","d":"Chunk of Biscoff spread swirled to perfection with lotus B"},{"n":"Hey Barbie","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":"Rose and Lycheeclassic to sweeten your hearts"},{"n":"Mystic Mango","p":249,"v":1,"c":"Drinks","s":"Mocktails","d":""},{"n":"Cherry Mango","p":279,"v":1,"c":"Drinks","s":"Mocktails","d":""},{"n":"Mutton Marag","p":289,"v":0,"c":"South Indian","s":"Soups","d":""},{"n":"Chilly Paneer","p":399,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Paneer Cigars","p":419,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Mokkajonna Velluli Karam","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Honey Chilli Toasted Potato","p":399,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Chilly Baby Corn","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Mushroom 65","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Paneer Manchurian","p":379,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Baby Corn Manchurian","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Chilly Mushroom","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Salt & Pepper Mushroom","p":399,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Babycorn 65","p":389,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Paneer 65","p":379,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Aamchur Baby Corn","p":399,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Schezwan Babycorn","p":399,"v":1,"c":"Chinese","s":"Veg Starters","d":""},{"n":"Kobbari Karam Kodi Fry","p":529,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Breaded Chicken","p":499,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Apollo Fish","p":529,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Loose Prawns","p":599,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chilly Chicken","p":489,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Pepper Chicken","p":479,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chilly Egg","p":399,"v":1,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chicken Manchurian","p":479,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Fish Manchurian","p":499,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Prawn Manchurian","p":579,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chilli Prawns","p":589,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chilly Fish","p":529,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Egg Manchurian","p":379,"v":1,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Chicken 65","p":459,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Egg 65","p":379,"v":1,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Oyster Fish","p":529,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Schezwan Egg Fry","p":399,"v":1,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Butter Garlic Chicken","p":489,"v":0,"c":"Chinese","s":"Non-veg Starters","d":""},{"n":"Baga Beach Bowl Paneer","p":499,"v":1,"c":"Chinese","s":"Killer Combos","d":""},{"n":"Baga Beach Bowl Fish","p":579,"v":0,"c":"Chinese","s":"Killer Combos","d":""},{"n":"Baga Beach Bowl Prawns","p":579,"v":0,"c":"Chinese","s":"Killer Combos","d":""},{"n":"Paneer Popcorn","p":429,"v":1,"c":"Continental","s":"Veg Starters","d":""},{"n":"Zatar Paneer","p":429,"v":1,"c":"Continental","s":"Veg Starters","d":""},{"n":"Chicken Popcorn","p":489,"v":0,"c":"Continental","s":"Non-veg Starters","d":""},{"n":"Fish Chips","p":529,"v":0,"c":"Continental","s":"Non-veg Starters","d":""},{"n":"Barbeque Smoked Chicken Wings","p":489,"v":0,"c":"Continental","s":"Non-veg Starters","d":"Juicy wings slow smoked and coated in a tangy, sweet barbeque glaze."},{"n":"Creamy Parmesan Chicken Wings","p":499,"v":0,"c":"Continental","s":"Non-veg Starters","d":"Crispy wings tossed in a rich, velvety Parmesan cheese sauce."},{"n":"Mango Chilli Wings","p":489,"v":0,"c":"Continental","s":"Non-veg Starters","d":"Crispy wings glazed with a sweet and tangy Alphonso mango sauce."},{"n":"Korean Chicken Wings","p":489,"v":0,"c":"Continental","s":"Non-veg Starters","d":"Crispy wings tossed in a sweet, sticky, and spicy Korean glaze."},{"n":"Lemon Butter Garlic Wings","p":489,"v":0,"c":"Continental","s":"Non-veg Starters","d":"Tangy, savory wings tossed in rich butter and fresh garlic."},{"n":"Keema Pani Puri Shots","p":459,"v":0,"c":"North Indian","s":"Non-veg Starters","d":""},{"n":"Mutton Ghee Roast","p":599,"v":0,"c":"North Indian","s":"Non-veg Starters","d":""},{"n":"Chicken Dum Biryani","p":519,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Mutton Dum Biryani","p":629,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Thrayam Spl Chicken Biryani","p":549,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Shahi Gosht Biryani","p":679,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Chicken Fry Piece Biryani","p":549,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Mutton Keema Biryani","p":679,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Mutton Fry Piece Biryani","p":679,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Thrayam Special Mutton Biryani","p":659,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Veg Biryani","p":419,"v":1,"c":"North Indian","s":"Biryani","d":""},{"n":"Paneer Biryani","p":449,"v":1,"c":"North Indian","s":"Biryani","d":""},{"n":"Mushroom Biryani","p":429,"v":1,"c":"North Indian","s":"Biryani","d":""},{"n":"Egg Biryani","p":439,"v":1,"c":"North Indian","s":"Biryani","d":""},{"n":"Chicken Tikka Biryani","p":519,"v":0,"c":"North Indian","s":"Biryani","d":""},{"n":"Veg Pulao","p":349,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Kashmiri Veg Pulao","p":399,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Jeera Pulao","p":359,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Green Peas Pulao","p":349,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Paneer Pulao","p":409,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Paneer Kaju Pulao","p":449,"v":1,"c":"North Indian","s":"Pulao","d":""},{"n":"Mushroom Masala","p":359,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Paneer Butter Masala","p":389,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Palak Kofta","p":389,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Kadhai Paneer","p":399,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Dal Tadka","p":349,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Kadhai Veg","p":359,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Palak Paneer","p":389,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Amritsari Paneer Tikka Masala","p":399,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Hariyali Methi Chaman","p":399,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Paneer Pasanda","p":399,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Methi Malai Mutter","p":399,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Veg Kolhapuri","p":379,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Saag Paneer","p":379,"v":1,"c":"North Indian","s":"Main Course Veg","d":""},{"n":"Butter Chicken","p":459,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Mutton Roganjosh","p":589,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Thrayam Special Mutton Curry","p":629,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Chicken Kali Mirchi","p":459,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Chicken Rara","p":459,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Nawabi Murgh","p":459,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Kadhai Murgh","p":459,"v":0,"c":"North Indian","s":"Main Course Non-veg","d":""},{"n":"Paneer Tikka Kebab","p":429,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Hara Bhara Tikka","p":399,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Broccoli Jalapeno Shots","p":429,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Malai Broccoli","p":449,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Stuffed Mushroom","p":449,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Edamame Seekh Kebab","p":499,"v":1,"c":"Tandoor","s":"Veg Kebabs","d":""},{"n":"Nellore Fish Tikka","p":559,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Mutton Seekh Kebab","p":589,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Murgh Malai Kebab","p":499,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Sriracha Wings","p":449,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Nallakaram Lollipop","p":499,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Peri Peri Chicken Kebab","p":529,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Harissa Chicken Kebab","p":529,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Pandu Mirchi Chicken Kebab","p":529,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Kali Mirchi Murgh Kebab","p":529,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Beetroot Murgh Kebab","p":529,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Tangdi Kebab","p":559,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Chicken Tikka","p":499,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Teekha Khatta Tandoori Prawns","p":599,"v":0,"c":"Tandoor","s":"Non-veg Kebabs","d":""},{"n":"Andhra Chicken Pulao","p":529,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Gongura Mutton Pulao","p":599,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Royyala Pulao","p":559,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Pachimirchi Kodi Pulao","p":529,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Mutton Marag Pulao","p":589,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Ghee Kaju Pulao","p":419,"v":1,"c":"South Indian","s":"Pulao","d":""},{"n":"Raagi Sangati","p":159,"v":1,"c":"South Indian","s":"Pulao","d":""},{"n":"Ulavacharu Veg Pulao","p":399,"v":1,"c":"South Indian","s":"Pulao","d":""},{"n":"Ulavacharu Chicken Pulao","p":519,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Natu Kodi Pulao","p":559,"v":0,"c":"South Indian","s":"Pulao","d":""},{"n":"Pachimirchi Mushroom Pulao","p":419,"v":1,"c":"South Indian","s":"Pulao","d":""},{"n":"Guthivankaya Pulao","p":399,"v":1,"c":"South Indian","s":"Pulao","d":""},{"n":"Steam Rice","p":179,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Curd Rice","p":249,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Bisibela Bath","p":349,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Nalla Karam Rice","p":279,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Usirikaya Rice","p":359,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Pappu Charu Annam","p":349,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Mango Curd Rice","p":299,"v":1,"c":"South Indian","s":"Rice","d":""},{"n":"Creamy Alfredo","p":379,"v":1,"c":"Continental","s":"Pasta","d":""},{"n":"Pink Rose Sauce","p":379,"v":1,"c":"Continental","s":"Pasta","d":""},{"n":"Arrabbiata Sauce","p":389,"v":0,"c":"Continental","s":"Pasta","d":""},{"n":"Cream Of Mushroom Soup","p":199,"v":1,"c":"Continental","s":"Soups","d":""},{"n":"Spinach & Basil Soup","p":199,"v":1,"c":"Continental","s":"Soups","d":""},{"n":"Cream Of Chicken Soup","p":229,"v":0,"c":"Continental","s":"Soups","d":""}];
+const CUISINES = ['South Indian','Tandoor','North Indian','Chinese','Continental','Desserts','Drinks'];
+const SUB_ORDER = ['Soups','Salads','Veg Starters','Non-veg Starters','Veg Kebabs','Non-veg Kebabs','Killer Combos',
+  'Veg Curries','Non-veg Curries','Main Course Veg','Main Course Non-veg','Biryani','Pulao','Rice','Rice & Noodles',
+  'Pasta','Breads','Desserts','Mango Signature','Mocktails','Beverages'];
+
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const fm = v => `<span class="fm ${v?'veg':'nv'}" title="${v?'Vegetarian':'Non-vegetarian'}"><i></i></span>`;
+
+let curCui = 'South Indian';
+const tabsEl = $('#mTabs'), bodyEl = $('#mBody'), searchEl = $('#mSearch'), vegEl = $('#mVeg');
+
+tabsEl.innerHTML = CUISINES.map(c =>
+  `<button class="tab${c===curCui?' on':''}" data-c="${c}">${c}</button>`).join('');
+tabsEl.addEventListener('click', e => {
+  const b = e.target.closest('.tab'); if (!b) return;
+  curCui = b.dataset.c;
+  tabsEl.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t === b));
+  searchEl.value = '';
+  renderMenu();
+});
+searchEl.addEventListener('input', renderMenu);
+vegEl.addEventListener('change', renderMenu);
+
+function itemHTML(it, showCui) {
+  return `<div class="mi">
+    <div class="mi-row">${fm(it.v)}<span class="mi-name">${esc(it.n)}${showCui?`<span class="mi-cui">· ${it.c}</span>`:''}</span>
+    <span class="mi-dots"></span><span class="mi-price">₹${it.p}</span></div>
+    ${it.d?`<div class="mi-desc">${esc(it.d)}</div>`:''}
+  </div>`;
+}
+function renderMenu() {
+  const q = searchEl.value.trim().toLowerCase();
+  const vegOnly = vegEl.checked;
+  let pool = MENU.filter(it => !vegOnly || it.v);
+  let html = '';
+  if (q) {
+    pool = pool.filter(it => (it.n + ' ' + it.s + ' ' + it.c + ' ' + it.d).toLowerCase().includes(q));
+    if (pool.length) {
+      html = `<div class="mgroup"><h3>${pool.length} match${pool.length>1?'es':''}</h3>
+        <div class="mitems">${pool.map(it => itemHTML(it, true)).join('')}</div></div>`;
+    }
+  } else {
+    const cui = pool.filter(it => it.c === curCui);
+    const subs = SUB_ORDER.filter(s => cui.some(it => it.s === s));
+    html = subs.map(s => `<div class="mgroup"><h3>${s}</h3>
+      <div class="mitems">${cui.filter(it => it.s === s).map(it => itemHTML(it, false)).join('')}</div></div>`).join('');
+    if (!cui.length) html = '';
+  }
+  bodyEl.innerHTML = html ||
+    `<div class="menu-empty"><b>Nothing on this leaf.</b>Try clearing the search or the veg filter.</div>`;
+}
+renderMenu();
+</script>
+</body>
+</html>
